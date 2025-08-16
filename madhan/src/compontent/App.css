@@ -1,0 +1,110 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+ /* Default light mode */
+  body.light-mode {
+  background-color: #ffffff;
+  color: #000000;
+  transition: all 0.3s ease;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Center container */
+.container {
+  text-align: center;
+  padding-top: 100px;
+}
+
+/* /* Button styles  */
+ .toggle-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.toggle-btn:hover {
+  background-color: #666;
+} */ 
+ 
+/* Light Mode */
+.applight {
+  background-color: #ffffff;
+  color: #000000;
+  height: 100vh;
+  text-align: center;
+  padding-top: 100px;
+  transition: all 0.4s ease;
+}
+
+/* Dark Mode */
+.appdark {
+  background-color: #121212;
+  color: #ffffff;
+  height: 100vh;
+  text-align: center;
+  padding-top: 100px;
+  transition: all 0.4s ease;
+}
+
+.toggle-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.toggle-btn:hover {
+  background-color: #666;
+}
+
